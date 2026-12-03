@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:191816,50:2d2a24,100:4a3f35&height=180&section=header&text=Caden%20O'Leary&fontSize=52&fontColor=e8dcc4&fontAlignY=38&desc=Computer%20Science%20%40%20University%20of%20Cincinnati%20%7C%20Software%2C%20AI%20%26%20Systems%20Engineering&descSize=16&descAlignY=60&descColor=b8a990" width="100%" alt="Caden O'Leary Banner" />
-
 <!-- Typing Subtitle -->
 <a href="https://coleary.wiki">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D4A373&center=true&vCenter=true&width=650&lines=Full-Stack+%26+AI%2FRAG+Systems;Industrial+IoT+%26+OPC+UA+Telemetry;CubeSat+Ground+Stations+%26+Embedded+Firmware" alt="Typing SVG" />
@@ -89,12 +86,3 @@ I'm a Computer Science student at the **University of Cincinnati** (B.S. CS, IT 
 ![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![OPC UA](https://img.shields.io/badge/OPC_UA-005571?style=for-the-badge&logo=opcua&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=djcadon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=191816&title_color=D4A373&icon_color=D4A373&text_color=e8dcc4" height="170" alt="djcadon's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=djcadon&layout=compact&theme=tokyonight&hide_border=true&bg_color=191816&title_color=D4A373&text_color=e8dcc4" height="170" alt="djcadon's Top Languages" />
-</div>
